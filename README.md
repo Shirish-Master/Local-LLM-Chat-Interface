@@ -1,4 +1,4 @@
-# Ollama-FastAPI-React-F7-Docker Chat Application
+# Local-LLM-Chat-Interface
 
 This project provides a simple template for setting up a chat application using FastAPI and websockets for the backend, and React with Framework7 for the frontend. It is designed to be fully local and containerized using Docker, leveraging the Ollama language model service with the Mistral model for natural language understanding tasks.
 
@@ -19,8 +19,8 @@ To get the application up and running, follow these steps:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/chigwell/Ollama-FastAPI-React-F7-Docker-Chat.git
-   cd Ollama-FastAPI-React-F7-Docker-Chat
+   git clone https://github.com/Shirish-Master/Local-LLM-Chat-Interface.git
+   cd Local-LLM-Chat-Interface
    ```
 
 2. Start the services using Docker Compose:
